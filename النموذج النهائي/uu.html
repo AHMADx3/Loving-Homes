@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="uu.css">
+    <title>فندق الحيوانات</title>
+</head>
+<body>
+
+    <header>
+        <button onclick="increaseFontSize()" style="background:#3a6cf4; color:#fff; border:none; padding:5px 10px; border-radius:5px; cursor:pointer; margin-right:15px; font-family:'Poppins', sans-serif;">تكبير الخط +</button>
+            <button onclick="resetFontSize()" style="background:#444; color:#fff; border:none; padding:5px 10px; border-radius:5px; cursor:pointer; margin-right:5px; font-family:'Poppins', sans-serif;">الوضع الطبيعي</button>
+        <a href="Input.html" class="logo">Loving Homes</a>
+        <nav class="navigation">
+            <a href="#services">الخدمات</a>
+            <a href="#projects">اخر الاخبار</a>
+            <a href="#contact">اتصل بنا</a>
+        </nav>
+    </header>
+
+
+    <section class="main">
+        <div>
+            <h2>احجز إقامة كلبك الآن
+                ملاحظة عن الضغط على اسم الشركة تنقل للصفحة الرئيسية<br><span></span>خطوات بسيطة لتجربة لا تُنسى</h2>
+            <h3>في فندق "لوفينغ هومز"، نسعى دائماً لجعل تجربة الحجز سهلة ومريحة تماماً كإقامة كلبك لدينا. سواء كنت تخطط لرحلة عمل سريعة وتحتاج إلى "حزمة اليوم الواحد"، أو تبحث عن الرفاهية المطلقة من خلال "الحزمة المميزة" أو "الكلاسيكية"، فإننا هنا لنلبي كافة تطلعاتك. كما يسعدنا ترتيب حزم مخصصة ومدروسة للإقامات الطويلة أو للكلاب ذات المتطلبات الإضافية لضمان راحتهم التامة. كل ما عليك فعله هو اختيار الباقة التي تناسب مستوى نشاط صديقك الوفي وتعبئة بياناتك في النموذج المخصص، أو الاتصال بنا مباشرة؛ وسيقوم فريقنا الودود بتأكيد حجزك والإجابة على كافة استفساراتك لضمان استعدادنا الكامل لاستقبال ضيفنا المميز بكل حب وحفاوة.</h3>
+            <a href="#projects" class="main-btn">شاهد طريقة الحجز</a>
+            <div class="social-icons">
+              <a href="https://x.com/AlshtHyat24751"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61576285986556"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/salesahama/"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@ahmad-fadi-g2u"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </section>
+<section class="booking" id="booking">
+        <h2 class="title">احجز إقامة كلبك الآن 🐾</h2>
+        <div class="booking-container">
+            <form action="#" method="POST" class="booking-form" onsubmit="alert('تم إرسال طلب الحجز بنجاح! سنتواصل معك قريباً لتأكيد التفاصيل.'); return false;">
+                
+                <div class="input-group">
+                    <label for="owner-name">اسم صاحب الكلب:</label>
+                    <input type="text" id="owner-name" placeholder="أدخل اسمك " required>
+                </div>
+
+                <div class="input-group">
+                    <label for="pet-name">اسم الكلب:</label>
+                    <input type="text" id="pet-name" placeholder="أدخل اسم كلبك" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="service">اختر الباقة / الخدمة:</label>
+                    <select id="service" required>
+                        <option value="" disabled selected>-- اختر الباقة المناسبة --</option>
+                        <option value="premium">الحزمة المميزة (المشي 4 مرات + 4 أنشطة)</option>
+                        <option value="classic">الحزمة الكلاسيكية (المشي 3 مرات + 3 أنشطة)</option>
+                        <option value="day">حزمة اليوم الواحد (المشي مرتين + أنشطة)</option>
+                        <option value="custom">حزمة مخصصة (إقامات طويلة أو متطلبات إضافية)</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="budget">الميزانية المقترحة أو المبلغ (دولار هونج كونج):</label>
+                    <input type="number" id="budget" placeholder="مثال: 500" min="0">
+                </div>
+
+                <div class="input-group">
+                    <label for="notes">ملاحظات إضافية (اختياري):</label>
+                    <textarea id="notes" rows="4" placeholder="اكتب أي متطلبات إضافية لكلبك هنا..."></textarea>
+                </div>
+
+                <button type="submit" class="main-btn submit-btn">إرسال طلب الحجز</button>
+            </form>
+        </div>
+    </section>
+        <div class="content">
+            <div class="card">
+                <div class="icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <div class="info">
+                    <h3>الهاتف</h3>
+                    <p>+0797879827</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="info">
+                    <h3>الايميل</h3>
+                    <p>Healthislife@Fadi.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <p class="footer-title">جميع الحقوق محفوظة @ <span> Loving Homes</span></p>
+        <div class="social-icons">
+        <a href="https://x.com/AlshtHyat24751"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61576285986556"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/salesahama/"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@ahmad-fadi-g2u"><i class="fab fa-youtube"></i></a>
+        </div>
+    </footer>
+<script src="Untitled-1.js"></script>
+</body>
+</html>
